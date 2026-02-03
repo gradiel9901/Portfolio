@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <meta name="description" content="Professional Portfolio Website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+    <script src="scripts/main.js" defer></script>
+  </head>
+  <body>
+    <header id="header" class="header">
+      <div class="container header__container">
+        <a href="#" class="logo">Portfolio.</a>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="#hero" class="nav__link">Home</a>
+            </li>
+            <li class="nav__item">
+              <a href="#about" class="nav__link">About</a>
+            </li>
+            <li class="nav__item">
+              <a href="#skills" class="nav__link">Skills</a>
+            </li>
+            <li class="nav__item">
+              <a href="#projects" class="nav__link">Projects</a>
+            </li>
+            <li class="nav__item">
+              <a href="#contact" class="nav__link">Contact</a>
+            </li>
+          </ul>
+          <button class="nav__toggle" aria-label="Toggle navigation">
+            <span class="nav__toggle-bar"></span>
+            <span class="nav__toggle-bar"></span>
+            <span class="nav__toggle-bar"></span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero section">
+        <div class="container hero__container">
+          <div class="hero__content">
+            <h1 class="hero__title">
+              Hello, I'm <span class="highlight">Your Name</span>
+            </h1>
+            <p class="hero__subtitle">Creative Developer & Designer</p>
+            <p class="hero__description">
+              I build exceptional digital experiences with modern technologies
+              and a focus on design excellence.
+            </p>
+            <div class="hero__actions">
+              <a href="#projects" class="btn btn--primary">View Work</a>
+              <a href="#contact" class="btn btn--outline">Contact Me</a>
+            </div>
+          </div>
+          <div class="hero__visual">
+            <!-- Placeholder for hero image/illustration -->
+            <div class="hero__blob"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about section">
+        <div class="container">
+          <h2 class="section__title">About Me</h2>
+          <div class="about__content">
+            <div class="about__text">
+              <p>
+                I am a passionate developer with a keen eye for design. I
+                specialize in building responsive, accessible, and performant
+                web applications. My journey in tech is driven by a curiosity to
+                learn and a desire to create impactful solutions.
+              </p>
+              <p>
+                When I'm not coding, you can find me exploring new design
+                trends, contributing to open source, or enjoying a good cup of
+                coffee.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="skills section">
+        <div class="container">
+          <h2 class="section__title">Skills</h2>
+          <div class="skills__grid">
+            <!-- Skill items will go here -->
+            <div class="skill-card">
+              <h3 class="skill-card__title">Frontend</h3>
+              <ul class="skill-card__list">
+                <li>HTML5 & CSS3</li>
+                <li>JavaScript (ES6+)</li>
+                <li>React / Next.js</li>
+                <li>Tailwind CSS</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <h3 class="skill-card__title">Backend</h3>
+              <ul class="skill-card__list">
+                <li>Node.js</li>
+                <li>Python</li>
+                <li>SQL / NoSQL</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <h3 class="skill-card__title">Tools</h3>
+              <ul class="skill-card__list">
+                <li>Git & GitHub</li>
+                <li>Figma</li>
+                <li>VS Code</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects section">
+        <div class="container">
+          <h2 class="section__title">Featured Projects</h2>
+          <div class="projects__grid">
+            <!-- Project Card 1 -->
+            <article class="project-card">
+              <div class="project-card__image-wrapper">
+                <!-- Placeholder image -->
+                <div class="project-card__placeholder"></div>
+              </div>
+              <div class="project-card__content">
+                <h3 class="project-card__title">Project Alpha</h3>
+                <p class="project-card__description">
+                  A modern web application built for seamless user interactions
+                  and high performance.
+                </p>
+                <div class="project-card__tags">
+                  <span class="tag">React</span>
+                  <span class="tag">Node.js</span>
+                </div>
+                <div class="project-card__links">
+                  <a href="#" class="btn btn--sm btn--outline">Demo</a>
+                  <a href="#" class="btn btn--sm btn--text">Code</a>
+                </div>
+              </div>
+            </article>
+            <!-- Project Card 2 -->
+            <article class="project-card">
+              <div class="project-card__image-wrapper">
+                <div class="project-card__placeholder"></div>
+              </div>
+              <div class="project-card__content">
+                <h3 class="project-card__title">Project Beta</h3>
+                <p class="project-card__description">
+                  An e-commerce platform with a focus on intuitive navigation
+                  and secure checkout.
+                </p>
+                <div class="project-card__tags">
+                  <span class="tag">Vue.js</span>
+                  <span class="tag">Firebase</span>
+                </div>
+                <div class="project-card__links">
+                  <a href="#" class="btn btn--sm btn--outline">Demo</a>
+                  <a href="#" class="btn btn--sm btn--text">Code</a>
+                </div>
+              </div>
+            </article>
+            <!-- Project Card 3 -->
+            <article class="project-card">
+              <div class="project-card__image-wrapper">
+                <div class="project-card__placeholder"></div>
+              </div>
+              <div class="project-card__content">
+                <h3 class="project-card__title">Project Gamma</h3>
+                <p class="project-card__description">
+                  A productivity tool designed to help teams collaborate more
+                  effectively.
+                </p>
+                <div class="project-card__tags">
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">Next.js</span>
+                </div>
+                <div class="project-card__links">
+                  <a href="#" class="btn btn--sm btn--outline">Demo</a>
+                  <a href="#" class="btn btn--sm btn--text">Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <div class="container contact__container">
+          <h2 class="section__title">Get In Touch</h2>
+          <p class="contact__text">
+            I'm currently looking for new opportunities. Whether you have a
+            question or just want to say hi, I'll try my best to get back to
+            you!
+          </p>
+          <a href="mailto:hello@example.com" class="btn btn--primary btn--lg"
+            >Say Hello</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__container">
+        <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="GitHub">GH</a>
+          <a href="#" class="social-link" aria-label="LinkedIn">LI</a>
+          <a href="#" class="social-link" aria-label="Twitter">TW</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
